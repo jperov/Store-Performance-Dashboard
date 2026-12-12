@@ -39,11 +39,11 @@ WITH CleanedData AS (
 
   SELECT 
     Date,
-    Ticket_id,
     Location,
-    Payment_Methods,    
-    Product_Name,
+    Payment_Methods,
+    Ticket_id,   
     Category,
+    Product_Name,
     Quantity,
     Net_Sales
   FROM CleanedData
