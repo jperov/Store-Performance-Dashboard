@@ -7,7 +7,7 @@ This interactive dashboard was created to provide retail management and executiv
 
 ### Features:
 * The KPI bar shows totals of Sales, AOV, UPT, and Upsells for the selected month.
-* Percent changes next to metrics show whether that metric performed better or worse on the selected month last year.
+* Percent changes next to KPI bar metrics show whether that metric performed better or worse on the selected month last year.
 * YTD line plots show each metrics performance trend over time.
 * The Store Performance Table allows users to select a date range and view YoY performance during that time period.
 
