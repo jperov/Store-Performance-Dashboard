@@ -2,8 +2,8 @@
 ## Dataset
 
 * **Source:** item-level sales transactions across all stores (from POS provider)
-* **Time Period:** 2024 - September 2025
-* **Number of rows:** 700K
+* **Time Period:** 2024 - November 2026
+* **Number of rows:** 1.57M
 * **Table Name:** "Sales_2024_YTD2025"
 
   **Schema**
