@@ -55,7 +55,7 @@ WITH CleanedData AS (
 
 Example Output:
 
-<img src="images/Daily_Sales_Example_Output.PNG" width="420" height="450" />
+<img src="images/Example_SQL-Query_Dashboard_Output.PNG" width="900" height="800" />
 
 <br>
 
