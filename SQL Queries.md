@@ -8,7 +8,7 @@
 
   **Schema**
 
-  <img src="images/dashboard_schema.PNG" width="295" height="320" />
+  <img src="images/Item-Level_Sales_2024-Nov2026_Schema.PNG" width="250" height="500" />
 
 
 <br>
